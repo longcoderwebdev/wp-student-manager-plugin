@@ -16,14 +16,15 @@
 2. Nhập Họ tên (Tiêu đề), Tiểu sử (Nội dung) và điền đầy đủ MSSV, Lớp, Ngày sinh ở khu vực "Thông tin bổ sung".
 3. Nhấn **Publish** (Đăng).
 4. Tạo một Page hoặc Post mới, chèn đoạn shortcode `[danh_sach_sinh_vien]` vào nội dung.
+
 5. Xem trang ngoài frontend để thấy kết quả.
 
 ## Ảnh minh họa kết quả
 
 ### 1. Khu vực thêm mới Sinh viên (Backend)
-![Backend CPT và Meta Box](Link_anh_chup_man_hinh_backend_cua_ban_tai_day)
-*(Ghi chú: Ảnh chụp màn hình giao diện nhập liệu Sinh viên)*
+![Backend CPT và Meta Box](<img width="1919" height="1079" alt="Screenshot 2026-03-30 182321" src="https://github.com/user-attachments/assets/1194acd7-7b59-4b72-818f-7d78a86552b0" />)
+
+
 
 ### 2. Bảng hiển thị Sinh viên (Frontend)
-![Frontend Shortcode Table](Link_anh_chup_man_hinh_frontend_cua_ban_tai_day)
-*(Ghi chú: Ảnh chụp màn hình bảng danh sách hiển thị ngoài page)*
+![Frontend Shortcode Table](<img width="1919" height="1021" alt="Screenshot 2026-03-30 182603" src="https://github.com/user-attachments/assets/7e7674ba-f7fd-4ce2-b194-80c1cbe512d6" />)
